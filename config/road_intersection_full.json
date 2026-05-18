@@ -1,0 +1,158 @@
+{
+  "output_path": "output/road_intersection_full.las",
+  "las_scale_m": 0.001,
+  "lidar_simulation": {
+    "enabled": true,
+    "xy_noise_stddev_m": 0.015,
+    "z_noise_stddev_m": 0.005,
+    "random_seed": 2026
+  },
+  "ground": {
+    "mode": "grid",
+    "width_m": 40.0,
+    "length_m": 40.0,
+    "density_points_per_square_meter": 400.0,
+    "center_x_m": 0.0,
+    "center_y_m": 0.0,
+    "ground_z_m": 0.0,
+    "classification": 2,
+    "intensity": 100
+  },
+  "lane_markings": [
+    {
+      "length_m": 11.25,
+      "width_m": 0.15,
+      "density_points_per_square_meter": 400.0,
+      "classification": 65,
+      "intensity": 230,
+      "placements": [
+        {"center_x_m": -14.375, "center_y_m": -5.25, "heading_deg": 0.0},
+        {"center_x_m": 14.375, "center_y_m": -5.25, "heading_deg": 0.0},
+        {"center_x_m": -14.375, "center_y_m": 5.25, "heading_deg": 0.0},
+        {"center_x_m": 14.375, "center_y_m": 5.25, "heading_deg": 0.0},
+        {"center_x_m": -5.25, "center_y_m": -14.375, "heading_deg": 90.0},
+        {"center_x_m": -5.25, "center_y_m": 14.375, "heading_deg": 90.0},
+        {"center_x_m": 5.25, "center_y_m": -14.375, "heading_deg": 90.0},
+        {"center_x_m": 5.25, "center_y_m": 14.375, "heading_deg": 90.0}
+      ]
+    },
+    {
+      "length_m": 2.0,
+      "width_m": 0.15,
+      "density_points_per_square_meter": 400.0,
+      "classification": 65,
+      "intensity": 230,
+      "placements": [
+        {"center_x_m": -17.0, "center_y_m": -1.75, "heading_deg": 0.0},
+        {"center_x_m": -11.0, "center_y_m": -1.75, "heading_deg": 0.0},
+        {"center_x_m": 11.0, "center_y_m": -1.75, "heading_deg": 0.0},
+        {"center_x_m": 17.0, "center_y_m": -1.75, "heading_deg": 0.0},
+        {"center_x_m": -17.0, "center_y_m": 1.75, "heading_deg": 0.0},
+        {"center_x_m": -11.0, "center_y_m": 1.75, "heading_deg": 0.0},
+        {"center_x_m": 11.0, "center_y_m": 1.75, "heading_deg": 0.0},
+        {"center_x_m": 17.0, "center_y_m": 1.75, "heading_deg": 0.0},
+        {"center_x_m": -1.75, "center_y_m": -17.0, "heading_deg": 90.0},
+        {"center_x_m": -1.75, "center_y_m": -11.0, "heading_deg": 90.0},
+        {"center_x_m": -1.75, "center_y_m": 11.0, "heading_deg": 90.0},
+        {"center_x_m": -1.75, "center_y_m": 17.0, "heading_deg": 90.0},
+        {"center_x_m": 1.75, "center_y_m": -17.0, "heading_deg": 90.0},
+        {"center_x_m": 1.75, "center_y_m": -11.0, "heading_deg": 90.0},
+        {"center_x_m": 1.75, "center_y_m": 11.0, "heading_deg": 90.0},
+        {"center_x_m": 1.75, "center_y_m": 17.0, "heading_deg": 90.0}
+      ]
+    }
+  ],
+  "arc_lane_markings": [
+    {
+      "center_x_m": -8.75,
+      "center_y_m": -8.75,
+      "radius_m": 3.5,
+      "start_angle_deg": 0.0,
+      "end_angle_deg": 90.0,
+      "line_width_m": 0.15,
+      "density_points_per_square_meter": 400.0,
+      "classification": 65,
+      "intensity": 230
+    },
+    {
+      "center_x_m": 8.75,
+      "center_y_m": -8.75,
+      "radius_m": 3.5,
+      "start_angle_deg": 90.0,
+      "end_angle_deg": 180.0,
+      "line_width_m": 0.15,
+      "density_points_per_square_meter": 400.0,
+      "classification": 65,
+      "intensity": 230
+    },
+    {
+      "center_x_m": -8.75,
+      "center_y_m": 8.75,
+      "radius_m": 3.5,
+      "start_angle_deg": -90.0,
+      "end_angle_deg": 0.0,
+      "line_width_m": 0.15,
+      "density_points_per_square_meter": 400.0,
+      "classification": 65,
+      "intensity": 230
+    },
+    {
+      "center_x_m": 8.75,
+      "center_y_m": 8.75,
+      "radius_m": 3.5,
+      "start_angle_deg": 180.0,
+      "end_angle_deg": 270.0,
+      "line_width_m": 0.15,
+      "density_points_per_square_meter": 400.0,
+      "classification": 65,
+      "intensity": 230
+    }
+  ],
+  "arrows": [
+    {
+      "length_m": 6.0,
+      "width_m": 2.0,
+      "density_points_per_square_meter": 400.0,
+      "classification": 64,
+      "intensity": 255,
+      "placements": [
+        {"center_x_m": -16.0, "center_y_m": -3.5, "heading_deg": 0.0},
+        {"center_x_m": 16.0, "center_y_m": 3.5, "heading_deg": 180.0},
+        {"center_x_m": 3.5, "center_y_m": -16.0, "heading_deg": 90.0},
+        {"center_x_m": -3.5, "center_y_m": 16.0, "heading_deg": -90.0}
+      ]
+    }
+  ],
+  "crosswalks": [
+    {
+      "length_m": 4.0,
+      "width_m": 10.5,
+      "stripe_width_m": 0.4,
+      "stripe_gap_m": 0.4,
+      "density_points_per_square_meter": 400.0,
+      "classification": 66,
+      "intensity": 240,
+      "placements": [
+        {"center_x_m": -10.0, "center_y_m": 0.0, "heading_deg": 0.0},
+        {"center_x_m": 10.0, "center_y_m": 0.0, "heading_deg": 0.0},
+        {"center_x_m": 0.0, "center_y_m": -10.0, "heading_deg": 90.0},
+        {"center_x_m": 0.0, "center_y_m": 10.0, "heading_deg": 90.0}
+      ]
+    }
+  ],
+  "stop_lines": [
+    {
+      "length_m": 10.5,
+      "width_m": 0.35,
+      "density_points_per_square_meter": 400.0,
+      "classification": 67,
+      "intensity": 245,
+      "placements": [
+        {"center_x_m": -8.0, "center_y_m": 0.0, "heading_deg": 90.0},
+        {"center_x_m": 8.0, "center_y_m": 0.0, "heading_deg": 90.0},
+        {"center_x_m": 0.0, "center_y_m": -8.0, "heading_deg": 0.0},
+        {"center_x_m": 0.0, "center_y_m": 8.0, "heading_deg": 0.0}
+      ]
+    }
+  ]
+}

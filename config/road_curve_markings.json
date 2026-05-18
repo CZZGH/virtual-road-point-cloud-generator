@@ -1,0 +1,67 @@
+{
+  "output_path": "output/road_curve_markings.las",
+  "las_scale_m": 0.001,
+  "lidar_simulation": {
+    "enabled": true,
+    "xy_noise_stddev_m": 0.015,
+    "z_noise_stddev_m": 0.005,
+    "random_seed": 2026
+  },
+  "ground": {
+    "mode": "grid",
+    "width_m": 45.0,
+    "length_m": 45.0,
+    "density_points_per_square_meter": 400.0,
+    "center_x_m": 20.0,
+    "center_y_m": 20.0,
+    "ground_z_m": 0.0,
+    "classification": 2,
+    "intensity": 100
+  },
+  "arc_lane_markings": [
+    {
+      "center_x_m": 0.0,
+      "center_y_m": 0.0,
+      "radius_m": 31.5,
+      "start_angle_deg": 0.0,
+      "end_angle_deg": 90.0,
+      "line_width_m": 0.15,
+      "density_points_per_square_meter": 400.0,
+      "classification": 65,
+      "intensity": 230
+    },
+    {
+      "center_x_m": 0.0,
+      "center_y_m": 0.0,
+      "radius_m": 38.5,
+      "start_angle_deg": 0.0,
+      "end_angle_deg": 90.0,
+      "line_width_m": 0.15,
+      "density_points_per_square_meter": 400.0,
+      "classification": 65,
+      "intensity": 230
+    }
+  ],
+  "lane_markings": [
+    {
+      "length_m": 2.0,
+      "width_m": 0.15,
+      "density_points_per_square_meter": 400.0,
+      "classification": 65,
+      "intensity": 230,
+      "placements": [
+        {"center_x_m": 34.952, "center_y_m": 1.832, "heading_deg": 93.0},
+        {"center_x_m": 33.807, "center_y_m": 9.059, "heading_deg": 105.0},
+        {"center_x_m": 31.185, "center_y_m": 15.89, "heading_deg": 117.0},
+        {"center_x_m": 27.2, "center_y_m": 22.026, "heading_deg": 129.0},
+        {"center_x_m": 22.026, "center_y_m": 27.2, "heading_deg": 141.0},
+        {"center_x_m": 15.89, "center_y_m": 31.185, "heading_deg": 153.0},
+        {"center_x_m": 9.059, "center_y_m": 33.807, "heading_deg": 165.0},
+        {"center_x_m": 1.832, "center_y_m": 34.952, "heading_deg": 177.0}
+      ]
+    }
+  ],
+  "arrows": [],
+  "crosswalks": [],
+  "stop_lines": []
+}

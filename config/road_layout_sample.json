@@ -1,0 +1,121 @@
+{
+  "output_path": "output/road_layout_scene.las",
+  "las_scale_m": 0.001,
+  "lidar_simulation": {
+    "enabled": true,
+    "xy_noise_stddev_m": 0.015,
+    "z_noise_stddev_m": 0.005,
+    "random_seed": 2026
+  },
+  "road_layout": {
+    "length_m": 100.0,
+    "ground_sampling_interval_m": 0.05,
+    "ground_z_m": 0.0,
+    "ground_classification": 2,
+    "ground_intensity": 100,
+    "lanes": [
+      {
+        "id": "lane_1",
+        "center_offset_m": -3.5,
+        "width_m": 3.5,
+        "direction": "forward"
+      },
+      {
+        "id": "lane_2",
+        "center_offset_m": 0.0,
+        "width_m": 3.5,
+        "direction": "forward"
+      },
+      {
+        "id": "lane_3",
+        "center_offset_m": 3.5,
+        "width_m": 3.5,
+        "direction": "forward"
+      }
+    ],
+    "boundaries": [
+      {
+        "lateral_offset_m": -5.25,
+        "line_type": "solid",
+        "line_width_m": 0.15,
+        "sampling_interval_m": 0.05,
+        "classification": 65,
+        "intensity": 230
+      },
+      {
+        "lateral_offset_m": -1.75,
+        "line_type": "dashed",
+        "dash_length_m": 2.0,
+        "gap_length_m": 4.0,
+        "line_width_m": 0.15,
+        "sampling_interval_m": 0.05,
+        "classification": 65,
+        "intensity": 230
+      },
+      {
+        "lateral_offset_m": 1.75,
+        "line_type": "dashed",
+        "dash_length_m": 2.0,
+        "gap_length_m": 4.0,
+        "line_width_m": 0.15,
+        "sampling_interval_m": 0.05,
+        "classification": 65,
+        "intensity": 230
+      },
+      {
+        "lateral_offset_m": 5.25,
+        "line_type": "solid",
+        "line_width_m": 0.15,
+        "sampling_interval_m": 0.05,
+        "classification": 65,
+        "intensity": 230
+      }
+    ],
+    "arrows": [
+      {
+        "lane_id": "lane_2",
+        "s_m": 30.0,
+        "arrow_type": "straight",
+        "length_m": 6.0,
+        "width_m": 2.0,
+        "sampling_interval_m": 0.05,
+        "classification": 64,
+        "intensity": 255
+      },
+      {
+        "lane_id": "lane_2",
+        "s_m": 50.0,
+        "arrow_type": "right",
+        "length_m": 6.0,
+        "width_m": 2.0,
+        "sampling_interval_m": 0.05,
+        "classification": 64,
+        "intensity": 255
+      }
+    ],
+    "stop_lines": [
+      {
+        "s_m": 80.0,
+        "t_min_m": -3.5,
+        "t_max_m": 3.5,
+        "line_width_m": 0.35,
+        "sampling_interval_m": 0.05,
+        "classification": 67,
+        "intensity": 245
+      }
+    ],
+    "crosswalks": [
+      {
+        "s_start_m": 90.0,
+        "s_end_m": 94.0,
+        "t_min_m": -5.25,
+        "t_max_m": 5.25,
+        "stripe_width_m": 0.4,
+        "stripe_gap_m": 0.4,
+        "sampling_interval_m": 0.05,
+        "classification": 66,
+        "intensity": 240
+      }
+    ]
+  }
+}
